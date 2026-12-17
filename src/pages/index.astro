@@ -5,6 +5,8 @@ import GlitchHeading from '../components/GlitchHeading.astro';
 import CredlyBadge from '../components/CredlyBadge.astro';
 
 // Verifiable credential featured on the homepage. Public badge for the JS-off fallback.
+const credlyBadgeIdPro = '78fb1d88-6de8-4c43-8a97-4f5d04ac7fda';
+const credlyVerifyPro = 'https://www.credly.com/badges/78fb1d88-6de8-4c43-8a97-4f5d04ac7fda/public_url';
 const credlyBadgeId = '4054ad95-fe1f-4fe2-a538-5f1a09673b9a';
 const credlyVerify = 'https://www.credly.com/badges/4054ad95-fe1f-4fe2-a538-5f1a09673b9a/public_url';
 
@@ -45,6 +47,26 @@ const focus = [
       <div class="hero-cta">
         <a class="btn btn-primary" href="/portfolio/">View portfolio</a>
         <a class="btn btn-ghost" href="/resume/">Read résumé</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="credential">
+    <div class="container credential-inner">
+      <div class="credential-copy">
+        <p class="eyebrow">// credential</p>
+        <h2 class="credential-title">Claude Certified Architect</h2>
+        <p class="credential-body">
+          Anthropic's <strong>Claude Certified Architect – Professional (CCAR-P)</strong>.
+        </p>
+        <div class="credential-cta">
+          <a class="btn btn-ghost" href={credlyVerifyPro} target="_blank" rel="noopener">
+            Verify on Credly ↗
+          </a>
+        </div>
+      </div>
+      <div class="credential-badge">
+        <CredlyBadge badgeId={credlyBadgeIdPro} />
       </div>
     </div>
   </section>
